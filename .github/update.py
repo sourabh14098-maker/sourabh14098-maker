@@ -3,7 +3,7 @@ import os, json, urllib.request, itertools, collections, pathlib, html
 
 def card(total, current, best, label):
     svg = '<svg xmlns="http://www.w3.org/2000/svg" width="820" height="136" viewBox="0 0 820 136" font-family="Arial,sans-serif"><rect width="820" height="136" rx="12" fill="#121b26"/><path d="M273 20v65M547 20v65" stroke="#354456"/>'
-    for x, n, text in zip((136,410,684),(total,current,best),('Contributions','Current streak · days','Longest streak · days')):
+    for x, n, text in zip((136,410,684),(total,current,best),('Total contributions','Current streak · days','Longest streak · days')):
         svg += f'<text x="{x}" y="52" font-size="34" fill="#a5cfff" text-anchor="middle" font-weight="bold">{n}</text><text x="{x}" y="80" fill="#e6edf3" font-size="16" text-anchor="middle">{text}</text>'
     svg += f'<text x="410" y="116" fill="#abb9ca" font-size="13" text-anchor="middle">{label}</text></svg>'
     pathlib.Path('assets/activity.svg').write_text(svg)
@@ -23,12 +23,28 @@ def query(q,v):
     if obj.get('errors'): raise RuntimeError(str(obj['errors']))
     return obj['data']['user']
 
+def collect_all_days(today):
+    account = query('query { user(login:"sourabh14098-maker") { createdAt } }', {})
+    start = date.fromisoformat(account['createdAt'][:10])
+    counts = {}
+    cursor = start
+    while cursor <= today:
+        end = min(today, cursor + timedelta(days=364))
+        data = query(
+            'query($from:DateTime!,$to:DateTime!){user(login:"sourabh14098-maker"){contributionsCollection(from:$from,to:$to){contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}',
+            {'from':str(cursor)+'T00:00:00Z','to':str(end)+'T23:59:59Z'}
+        )
+        for week in data['contributionsCollection']['contributionCalendar']['weeks']:
+            for day in week['contributionDays']:
+                d = date.fromisoformat(day['date'])
+                if cursor <= d <= end:
+                    counts[d] = day['contributionCount']
+        cursor = end + timedelta(days=1)
+    return [counts.get(start + timedelta(days=i), 0) for i in range((today-start).days+1)]
+
 if __name__=='__main__':
     today=datetime.now(timezone.utc).date()
-    start=today-timedelta(days=364)
-    data=query('''query($from:DateTime!,$to:DateTime!){user(login:"sourabh14098-maker"){contributionsCollection(from:$from,to:$to){contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}''',{'from':str(start)+'T00:00:00Z','to':str(today)+'T23:59:59Z'})
-    counts={d['date']:d['contributionCount'] for w in data['contributionsCollection']['contributionCalendar']['weeks'] for d in w['contributionDays']}
-    days=[counts[str(start+timedelta(days=i))] for i in range(365)]
+    days=collect_all_days(today)
     langs=collections.Counter()
     cursor=None
     while True:
@@ -37,7 +53,7 @@ if __name__=='__main__':
             for item in r['languages']['edges']: langs[item['node']['name']]+=item['size']
         if not repos['pageInfo']['hasNextPage']: break
         cursor=repos['pageInfo']['endCursor']
-    card(*streaks(days),f'Last 365 days · Through {today} UTC')
+    card(*streaks(days),f'All-time visible activity · Through {today} UTC')
     if sum(langs.values()):
         line=' · '.join(f'**{html.escape(k)}** {n/sum(langs.values()):.1%}' for k,n in langs.most_common(5))
         p=pathlib.Path('README.md')
