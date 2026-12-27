@@ -1,83 +1,48 @@
-# 👋 Hi, I'm Sourabh Raj
+![Sourabh Raj — Full-stack developer and BCA student in Bengaluru, India](assets/header.svg)
 
-### 🚀 Computer Science Student | Frontend Developer | Full Stack Learner
+## About me
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3000&color=36BCF7&center=true&vCenter=true&width=800&lines=Frontend+Developer;MERN+Stack+Learner;Building+StudyHub;Future+Software+Engineer" />
-</p>
----
+I build web apps with React, TypeScript and Node.js. I started StudyHub to give classmates one place to share notes. Now I’m working on DitchX, a privacy-focused search project.
 
-## 💫 About Me
+I’m studying computer applications in Bengaluru and preparing for a software engineering role. I practice algorithms in Java and C++ and explore how AI can improve web search.
 
-- 🎓 Computer Science Student
-- 💻 Creator of StudyHub Notes Platform
-- 🌱 Learning MERN Stack
-- 🚀 Interested in Web Development & AI
-- 📚 Practicing DSA in Java & C++
-- 🎯 Goal: Software Engineer
+## Featured projects
 
----
+| Project | What I built |
+| --- | --- |
+| **DitchX** | A search interface that keeps your query as you switch between web, image, video and news results. *In progress.* |
+| **StudyHub** | A place for students to upload and download course notes. [Live demo](https://dainty-bienenstitch-127b68.netlify.app) |
+| **NYXO Portfolio** | My developer portfolio with motion and interactive project previews. |
+| **SR Fitness** | A landing page for a fitness brand. |
 
-## 🛠 Tech Stack
+## Tech stack
 
-### Frontend
-HTML • CSS • JavaScript • React • Next.js • Tailwind CSS
+![HTML, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, Java, Python, Git and VS Code](assets/stack.svg)
 
-### Backend
-Node.js • Express.js
+**Frontend** · HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS  
+**Backend** · Node.js, Express, REST APIs  
+**Databases** · MongoDB, MySQL  
+**Programming** · Java, C++, Python  
+**Tools** · Git, GitHub, VS Code, Postman, Netlify, Vercel
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express,mongodb,java,python,git,github,vscode" />
-</p>
+## GitHub stats
 
+[![Contributions, current streak and longest streak](assets/activity.svg)](https://github.com/sourabh14098-maker?tab=overview)
 
-### Database
-MongoDB
+**[Top languages](https://github.com/sourabh14098-maker?tab=repositories)**
 
-### Tools
-Git • GitHub • VS Code • Postman • Netlify
+<!-- languages -->
+See the languages used in my [public repositories](https://github.com/sourabh14098-maker?tab=repositories).
+<!-- end -->
 
----
+## Current goals
 
-## 🚀 Featured Projects
+- Learn Next.js by building and deploying a SaaS app.
+- Study system design through search, caching and API design.
+- Deepen my MERN stack skills and take on freelance web projects.
 
-### 📚 StudyHub
-Notes Sharing Platform for Students
+## Connect
 
-🌐 Live Demo:
-https://dainty-bienenstitch-127b68.netlify.app
+[LinkedIn](https://www.linkedin.com/in/sourabhraj14098/) · [sourabh14098@gmail.com](mailto:sourabh14098@gmail.com)
 
-
-### 🏋️ Fitness Website
-Modern Fitness Landing Page
-
-### 🌐 Portfolio Website
-Personal Developer Portfolio
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sourabh14098-maker&show_icons=true&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=sourabh14098-maker&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sourabh14098-maker&layout=compact&theme=tokyonight)
-
----
-
-## 🎯 Current Goals
-
-- Learn Next.js
-- Learn System Design
-- Build SaaS Projects
-- Start Freelancing
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn:(https://www.linkedin.com/in/sourabhraj14098?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
-- Email: sourabh14098@gmail.com
-
-⭐ Thanks for visiting my profile!
+Thanks for visiting my profile.
