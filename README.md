@@ -32,7 +32,9 @@ I’m studying computer applications in Bengaluru and preparing for a software e
 **[Top languages](https://github.com/sourabh14098-maker?tab=repositories)**
 
 <!-- languages -->
-See the languages used in my [public repositories](https://github.com/sourabh14098-maker?tab=repositories).
+**TypeScript** 58.5% · **HTML** 14.0% · **CSS** 11.4% · **JavaScript** 4.4% · **Python** 4.1%
+
+By code size in my public, non-fork repositories.
 <!-- end -->
 
 ## Current goals
