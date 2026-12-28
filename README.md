@@ -32,7 +32,7 @@ I’m studying computer applications in Bengaluru and preparing for a software e
 **[Top languages](https://github.com/sourabh14098-maker?tab=repositories)**
 
 <!-- languages -->
-**TypeScript** 58.5% · **HTML** 14.0% · **CSS** 11.4% · **JavaScript** 4.4% · **Python** 4.1%
+**TypeScript** 66.2% · **HTML** 11.3% · **CSS** 9.4% · **JavaScript** 3.7% · **Python** 3.3%
 
 By code size in my public, non-fork repositories.
 <!-- end -->
